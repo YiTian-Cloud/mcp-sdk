@@ -1,0 +1,19 @@
+{
+  "name": "@yitian-cloud/mcp-client",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "files": ["dist"],
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com",
+    "access": "restricted"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json"
+  },
+  "dependencies": {
+    "@yitian-cloud/platform-runtime": "^1.0.0",
+    "undici": "^6.23.0"
+  }
+}
