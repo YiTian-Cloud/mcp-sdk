@@ -26,6 +26,6 @@ jobs:
 
       - run: pnpm install
       - run: pnpm build
-      - run: pnpm -r publish --access restricted
+      - run: pnpm -r publish --no-git-checks
         env:
           NODE_AUTH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
