@@ -6,6 +6,7 @@
     "build": "pnpm -r build"
   },
   "devDependencies": {
+    "@types/node": "^25.0.6",
     "typescript": "^5.9.3"
   }
 }

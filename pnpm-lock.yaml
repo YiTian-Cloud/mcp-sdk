@@ -8,6 +8,9 @@ importers:
 
   .:
     devDependencies:
+      '@types/node':
+        specifier: ^25.0.6
+        version: 25.0.6
       typescript:
         specifier: ^5.9.3
         version: 5.9.3
@@ -28,6 +31,9 @@ importers:
         version: 1.0.0
 
 packages:
+
+  '@types/node@25.0.6':
+    resolution: {integrity: sha512-NNu0sjyNxpoiW3YuVFfNz7mxSQ+S4X2G28uqg2s+CzoqoQjLPsWSbsFFyztIAqt2vb8kfEAsJNepMGPTxFDx3Q==}
 
   '@yitian-cloud/platform-runtime@1.0.0':
     resolution: {integrity: sha512-msNw0i2qKUU9tt7FnOytMtbWBuUwq/tWcMFuPZboP1xpdTGN7ajOTsbk8XsLdKvUyWhzNK/mgwgninGpG/I4Mg==, tarball: https://npm.pkg.github.com/download/@yitian-cloud/platform-runtime/1.0.0/ce5f4ebcc9b63f0f16454b857998930ed9a1c0ef}
@@ -85,11 +91,18 @@ packages:
     engines: {node: '>=14.17'}
     hasBin: true
 
+  undici-types@7.16.0:
+    resolution: {integrity: sha512-Zz+aZWSj8LE6zoxD+xrjh4VfkIG8Ya6LvYkZqtUQGJPZjYl53ypCaUwWqo7eI0x66KBGeRo+mlBEkMSeSZ38Nw==}
+
   undici@6.23.0:
     resolution: {integrity: sha512-VfQPToRA5FZs/qJxLIinmU59u0r7LXqoJkCzinq3ckNJp3vKEh7jTWN589YQ5+aoAC/TGRLyJLCPKcLQbM8r9g==}
     engines: {node: '>=18.17'}
 
 snapshots:
+
+  '@types/node@25.0.6':
+    dependencies:
+      undici-types: 7.16.0
 
   '@yitian-cloud/platform-runtime@1.0.0':
     dependencies:
@@ -147,5 +160,7 @@ snapshots:
   semver@7.7.3: {}
 
   typescript@5.9.3: {}
+
+  undici-types@7.16.0: {}
 
   undici@6.23.0: {}
